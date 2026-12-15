@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryan Rajesh Gupta — Data Science & AI Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="antialiased selection:bg-[#E06D3B] selection:text-white">
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Sticky Editorial Header -->
+  <header class="sticky top-0 z-40 bg-[#F8F5EE]/92 backdrop-blur-md border-b-2 border-[#12141A]">
+    <div id="scroll-progress" class="h-[3px] bg-[#E06D3B] w-0 transition-all duration-75"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3 group">
+        <span class="w-9 h-9 bg-[#12141A] text-[#F8F5EE] font-mono font-bold text-sm flex items-center justify-center border-2 border-[#12141A] group-hover:bg-[#E06D3B] transition-colors">
+          AG
+        </span>
+        <span class="font-display font-bold tracking-tight text-base sm:text-lg">
+          Aryan Rajesh Gupta
+        </span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium">
+        <a href="#about" class="nav-link text-[#4B5162] hover:text-[#12141A] transition-colors">About</a>
+        <a href="#projects" class="nav-link text-[#4B5162] hover:text-[#12141A] transition-colors">Projects</a>
+        <a href="#skills" class="nav-link text-[#4B5162] hover:text-[#12141A] transition-colors">Skills</a>
+        <a href="#experience" class="nav-link text-[#4B5162] hover:text-[#12141A] transition-colors">Experience</a>
+        <a href="#contact" class="nav-link text-[#4B5162] hover:text-[#12141A] transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button id="open-resume-nav" class="brutal-btn bg-[#FFFDF8] text-[#12141A] font-mono text-xs font-semibold px-3.5 py-2 flex items-center gap-1.5 cursor-pointer">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          <span>View Resume</span>
+        </button>
+
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden brutal-btn bg-[#FFFDF8] p-2 cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t-2 border-[#12141A] bg-[#FFFDF8] px-4 py-4 space-y-2">
+      <a href="#about" class="mobile-nav-link block py-2 font-mono text-xs uppercase tracking-wider font-semibold">01. About</a>
+      <a href="#projects" class="mobile-nav-link block py-2 font-mono text-xs uppercase tracking-wider font-semibold">02. Projects</a>
+      <a href="#skills" class="mobile-nav-link block py-2 font-mono text-xs uppercase tracking-wider font-semibold">03. Technical Skills</a>
+      <a href="#experience" class="mobile-nav-link block py-2 font-mono text-xs uppercase tracking-wider font-semibold">04. Experience & Education</a>
+      <a href="#contact" class="mobile-nav-link block py-2 font-mono text-xs uppercase tracking-wider font-semibold">05. Contact</a>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-6xl mx-auto px-4 sm:px-6 pt-10 sm:pt-16 pb-20 space-y-20 sm:space-y-28">
+    <!-- Hero Section -->
+    <section id="about" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start reveal">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-[#FFFDF8] border-2 border-[#12141A] font-mono text-xs font-semibold uppercase tracking-wider">
+          <span class="w-2 h-2 rounded-full bg-[#2E7D5B]"></span>
+          <span>Mumbai, India • B.Sc. Data Science & AI</span>
+        </div>
+
+        <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.08] tracking-tight text-[#12141A]">
+          Building ML pipelines, data systems &amp; production-style Python apps.
+        </h1>
+
+        <p class="text-base sm:text-lg text-[#4B5162] leading-relaxed max-w-2xl">
+          Data Science &amp; AI undergraduate at Bhavan's College with hands-on Python experience across machine learning model development, statistical analysis (Python &amp; R), and interactive Streamlit web apps—applying OOP, data validation, and security best practices.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <a href="#projects" class="brutal-btn bg-[#12141A] text-[#F8F5EE] font-mono text-xs sm:text-sm font-semibold px-5 py-3">
+            Explore Projects →
+          </a>
+          <button id="open-resume-hero" class="brutal-btn bg-[#E06D3B] text-white font-mono text-xs sm:text-sm font-semibold px-5 py-3 cursor-pointer">
+            Resume View Window
+          </button>
+          <a href="https://github.com/aryancodes12" target="_blank" rel="noopener noreferrer" class="brutal-btn bg-[#FFFDF8] text-[#12141A] font-mono text-xs sm:text-sm font-semibold px-4 py-3">
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Track Record Card -->
+      <aside class="lg:col-span-5 brutal-card p-6 sm:p-7 space-y-6">
+        <div class="flex items-center justify-between border-b-2 border-[#12141A] pb-3.5">
+          <span class="font-mono text-xs font-bold uppercase tracking-wider">Academic &amp; Hackathon Record</span>
+          <span class="font-mono text-xs text-[#4B5162]">2025 – 2028</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+          <div class="p-3.5 bg-[#F8F5EE] border-2 border-[#12141A]">
+            <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#12141A]">8.62<span class="text-base font-mono font-normal text-[#4B5162]">/10</span></div>
+            <div class="font-mono text-[11px] uppercase tracking-wider text-[#4B5162] mt-1">First Year CGPA</div>
+          </div>
+          <div class="p-3.5 bg-[#F8F5EE] border-2 border-[#12141A]">
+            <div class="font-display font-extrabold text-2xl sm:text-3xl text-[#E06D3B]">~97%</div>
+            <div class="font-mono text-[11px] uppercase tracking-wider text-[#4B5162] mt-1">Regression R² Score</div>
+          </div>
+        </div>
+
+        <div class="space-y-3">
+          <div class="flex items-start gap-3">
+            <span class="font-mono text-xs font-bold px-2 py-0.5 bg-[#E9B949] border border-[#12141A] shrink-0 mt-0.5">2ND PLACE</span>
+            <div>
+              <p class="font-semibold text-sm text-[#12141A]">Snapchat AR Hackathon</p>
+              <p class="text-xs text-[#4B5162]">Team Snapchat India • GenAI AR Lenses</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="font-mono text-xs font-bold px-2 py-0.5 bg-[#2E7D5B] text-white border border-[#12141A] shrink-0 mt-0.5">1ST PLACE</span>
+            <div>
+              <p class="font-semibold text-sm text-[#12141A]">Start-up Building Bootcamp</p>
+              <p class="text-xs text-[#4B5162]">Winner • Mirror Logic Event Winner</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-3 border-t border-[#12141A]/20 flex flex-wrap gap-1.5">
+          <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Python</span>
+          <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">R</span>
+          <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Scikit-learn</span>
+          <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">XGBoost</span>
+          <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Streamlit</span>
+          <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">MySQL</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="space-y-8 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b-2 border-[#12141A] pb-5">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#E06D3B]">02 // Selected Work</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl mt-1">Projects &amp; ML Applications</h2>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active font-mono text-xs font-semibold px-3.5 py-2 border-2 border-[#12141A] bg-[#12141A] text-[#F8F5EE] cursor-pointer" data-filter="all">All (6)</button>
+          <button class="filter-btn font-mono text-xs font-semibold px-3.5 py-2 border-2 border-[#12141A] bg-[#FFFDF8] text-[#12141A] cursor-pointer" data-filter="ml">Machine Learning</button>
+          <button class="filter-btn font-mono text-xs font-semibold px-3.5 py-2 border-2 border-[#12141A] bg-[#FFFDF8] text-[#12141A] cursor-pointer" data-filter="data">Data Analysis &amp; R</button>
+          <button class="filter-btn font-mono text-xs font-semibold px-3.5 py-2 border-2 border-[#12141A] bg-[#FFFDF8] text-[#12141A] cursor-pointer" data-filter="systems">CLI &amp; Systems</button>
+        </div>
+      </div>
+
+      <!-- Skill Filter Indicator Banner -->
+      <div id="skill-filter-banner" class="hidden items-center justify-between px-4 py-2.5 bg-[#E9B949]/30 border-2 border-[#12141A]">
+        <span class="font-mono text-xs font-semibold">Showing projects using skill: <strong id="active-skill-name" class="underline"></strong></span>
+        <button id="clear-skill-highlight" class="font-mono text-xs font-bold px-2.5 py-1 bg-[#12141A] text-white cursor-pointer">Clear Highlight ✕</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Project 1 -->
+        <article class="project-card brutal-card p-6 flex flex-col justify-between cursor-pointer" data-category="ml" data-project-id="salary" data-skills="Python,Pandas,XGBoost,Streamlit">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold uppercase px-2 py-0.5 bg-[#E06D3B]/15 text-[#12141A] border border-[#12141A]">Regression • ML</span>
+              <span class="font-mono text-xs text-[#4B5162]">01</span>
+            </div>
+            <h3 class="font-display font-bold text-xl leading-snug">Salary Prediction Model</h3>
+            <p class="text-sm text-[#4B5162] leading-relaxed">
+              End-to-end salary prediction pipeline covering EDA, data cleaning, and feature engineering using XGBoost regression, deployed as an interactive Streamlit web app.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-[#12141A]/15 space-y-3">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Python</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Pandas</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">XGBoost</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Streamlit</span>
+            </div>
+            <div class="font-mono text-xs font-semibold text-[#E06D3B] flex items-center justify-between">
+              <span>Inspect Case Study</span>
+              <span>→</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card brutal-card p-6 flex flex-col justify-between cursor-pointer" data-category="ml" data-project-id="gearbox" data-skills="Python,Pandas,Scikit-learn,Joblib,Streamlit">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold uppercase px-2 py-0.5 bg-[#E06D3B]/15 text-[#12141A] border border-[#12141A]">Classification • ML</span>
+              <span class="font-mono text-xs text-[#4B5162]">02</span>
+            </div>
+            <h3 class="font-display font-bold text-xl leading-snug">Gearbox Failure Prediction</h3>
+            <p class="text-sm text-[#4B5162] leading-relaxed">
+              Predictive maintenance classifier estimating gearbox failures from load, temperature, vibration, and oil level parameters via serialized Joblib pipelines and Streamlit.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-[#12141A]/15 space-y-3">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Python</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Scikit-learn</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Joblib</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Streamlit</span>
+            </div>
+            <div class="font-mono text-xs font-semibold text-[#E06D3B] flex items-center justify-between">
+              <span>Inspect Case Study</span>
+              <span>→</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card brutal-card p-6 flex flex-col justify-between cursor-pointer" data-category="ml" data-project-id="wine" data-skills="Python,Pandas,Scikit-learn,Joblib,Streamlit">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold uppercase px-2 py-0.5 bg-[#E06D3B]/15 text-[#12141A] border border-[#12141A]">Classification • ML</span>
+              <span class="font-mono text-xs text-[#4B5162]">03</span>
+            </div>
+            <h3 class="font-display font-bold text-xl leading-snug">Wine Type Classification</h3>
+            <p class="text-sm text-[#4B5162] leading-relaxed">
+              Multi-feature classification model distinguishing red and white wines across 12 physicochemical attributes (acidity, sugar, pH, alcohol) with live Streamlit inference.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-[#12141A]/15 space-y-3">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Python</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Pandas</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Scikit-learn</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Streamlit</span>
+            </div>
+            <div class="font-mono text-xs font-semibold text-[#E06D3B] flex items-center justify-between">
+              <span>Inspect Case Study</span>
+              <span>→</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card brutal-card p-6 flex flex-col justify-between cursor-pointer" data-category="systems data" data-project-id="synthalytics" data-skills="Python,Pandas,Anthropic SDK,CLI">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold uppercase px-2 py-0.5 bg-[#2E7D5B]/15 text-[#12141A] border border-[#12141A]">AI CLI • EDA</span>
+              <span class="font-mono text-xs text-[#4B5162]">04</span>
+            </div>
+            <h3 class="font-display font-bold text-xl leading-snug">Synthalytics — AI Terminal Data Tool</h3>
+            <p class="text-sm text-[#4B5162] leading-relaxed">
+              Terminal-first CLI automating CSV/tabular data ingestion, exploratory data analysis, and AI-assisted insight generation via a modular phased architecture.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-[#12141A]/15 space-y-3">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Python</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Pandas</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Anthropic SDK</span>
+            </div>
+            <div class="font-mono text-xs font-semibold text-[#E06D3B] flex items-center justify-between">
+              <span>Inspect Case Study</span>
+              <span>→</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card brutal-card p-6 flex flex-col justify-between cursor-pointer" data-category="systems" data-project-id="auth" data-skills="Python,MySQL,PyMySQL,bcrypt,Rich,OOP">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold uppercase px-2 py-0.5 bg-[#2E7D5B]/15 text-[#12141A] border border-[#12141A]">Security • Backend</span>
+              <span class="font-mono text-xs text-[#4B5162]">05</span>
+            </div>
+            <h3 class="font-display font-bold text-xl leading-snug">Modular Auth CLI with MySQL</h3>
+            <p class="text-sm text-[#4B5162] leading-relaxed">
+              17-module, 1,300+ line OOP authentication system with Rich terminal UI (25+ components, 15 themes), bcrypt password hashing, session management, and MySQL persistence.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-[#12141A]/15 space-y-3">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Python</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">MySQL</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">bcrypt</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Rich</span>
+            </div>
+            <div class="font-mono text-xs font-semibold text-[#E06D3B] flex items-center justify-between">
+              <span>Inspect Case Study</span>
+              <span>→</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="project-card brutal-card p-6 flex flex-col justify-between cursor-pointer" data-category="data" data-project-id="meme" data-skills="R,Statistical Modelling,EDA">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[11px] font-bold uppercase px-2 py-0.5 bg-[#E9B949]/35 text-[#12141A] border border-[#12141A]">Statistics • R</span>
+              <span class="font-mono text-xs text-[#4B5162]">06</span>
+            </div>
+            <h3 class="font-display font-bold text-xl leading-snug">Meme Hackathon Dataset Analysis</h3>
+            <p class="text-sm text-[#4B5162] leading-relaxed">
+              Cleaned a 12+ variable dataset in R and built 5 simple + 2 multiple linear regression models (~97% R²), paired with boxplots, heatmaps, and 2D/3D scatter plots.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-[#12141A]/15 space-y-3">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">R</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">Linear Regression</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 bg-[#F8F5EE] border border-[#12141A]">2D/3D Viz</span>
+            </div>
+            <div class="font-mono text-xs font-semibold text-[#E06D3B] flex items-center justify-between">
+              <span>Inspect Case Study</span>
+              <span>→</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="space-y-8 reveal">
+      <div class="border-b-2 border-[#12141A] pb-5 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#E06D3B]">03 // Stack &amp; Tooling</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl mt-1">Technical Skills</h2>
+        </div>
+        <p class="font-mono text-xs text-[#4B5162]">Click any highlighted skill to filter matching projects</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="brutal-card p-6 space-y-4">
+          <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-[#E06D3B]">Programming &amp; Databases</h3>
+          <div class="flex flex-wrap gap-2">
+            <button class="skill-pill" data-skill="Python">Python</button>
+            <button class="skill-pill" data-skill="R">R</button>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">HTML/CSS</span>
+            <button class="skill-pill" data-skill="MySQL">MySQL</button>
+            <span class="skill-tag">Oracle</span>
+            <button class="skill-pill" data-skill="PyMySQL">PyMySQL</button>
+          </div>
+        </div>
+
+        <div class="brutal-card p-6 space-y-4">
+          <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-[#E06D3B]">Machine Learning &amp; Data Science</h3>
+          <div class="flex flex-wrap gap-2">
+            <button class="skill-pill" data-skill="Scikit-learn">Scikit-learn</button>
+            <button class="skill-pill" data-skill="XGBoost">XGBoost</button>
+            <button class="skill-pill" data-skill="Streamlit">Streamlit</button>
+            <button class="skill-pill" data-skill="Joblib">Joblib</button>
+            <button class="skill-pill" data-skill="Pandas">Pandas</button>
+            <span class="skill-tag">NumPy</span>
+            <button class="skill-pill" data-skill="Statistical Modelling">Statistical Modelling</button>
+            <button class="skill-pill" data-skill="EDA">EDA &amp; Cleaning</button>
+          </div>
+        </div>
+
+        <div class="brutal-card p-6 space-y-4">
+          <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-[#E06D3B]">Visualization, Engineering &amp; Tools</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-tag">Matplotlib</span>
+            <span class="skill-tag">Seaborn</span>
+            <span class="skill-tag">2D/3D Visualization</span>
+            <button class="skill-pill" data-skill="OOP">OOP</button>
+            <button class="skill-pill" data-skill="Rich">Rich Terminal UI</button>
+            <button class="skill-pill" data-skill="bcrypt">bcrypt &amp; Sessions</button>
+            <span class="skill-tag">Git &amp; GitHub</span>
+            <span class="skill-tag">Linux (Arch/EndeavourOS)</span>
+            <span class="skill-tag">Lens Studio</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience, Hackathons & Education -->
+    <section id="experience" class="grid grid-cols-1 lg:grid-cols-12 gap-8 reveal">
+      <div class="lg:col-span-6 space-y-6">
+        <div class="border-b-2 border-[#12141A] pb-4">
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#E06D3B]">04 // Education</span>
+          <h2 class="font-display font-extrabold text-3xl mt-1">Academic Background</h2>
+        </div>
+
+        <div class="space-y-4">
+          <div class="brutal-card p-5 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-mono text-xs font-bold text-[#E06D3B]">2025 – 2028 (Expected)</span>
+              <span class="font-mono text-xs font-bold px-2 py-0.5 bg-[#12141A] text-white">CGPA: 8.62/10</span>
+            </div>
+            <h3 class="font-display font-bold text-lg">B.Sc. Data Science &amp; Artificial Intelligence</h3>
+            <p class="text-sm text-[#4B5162]">Bhavan's College, Mumbai • First Year</p>
+          </div>
+
+          <div class="brutal-card p-5 space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-bold text-[#4B5162]">2025</span>
+              <span class="font-mono text-xs font-semibold">68.33%</span>
+            </div>
+            <h3 class="font-display font-bold text-lg">12th Grade (Science)</h3>
+            <p class="text-sm text-[#4B5162]">R.D. National College, Mumbai</p>
+          </div>
+
+          <div class="brutal-card p-5 space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-bold text-[#4B5162]">2023</span>
+              <span class="font-mono text-xs font-semibold">81.20%</span>
+            </div>
+            <h3 class="font-display font-bold text-lg">10th Grade</h3>
+            <p class="text-sm text-[#4B5162]">Santacruz West Municipal School, Mumbai</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 space-y-6">
+        <div class="border-b-2 border-[#12141A] pb-4">
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#E06D3B]">05 // Recognition</span>
+          <h2 class="font-display font-extrabold text-3xl mt-1">Hackathons &amp; Achievements</h2>
+        </div>
+
+        <div class="brutal-card p-6 space-y-5">
+          <div class="space-y-3">
+            <div class="pb-3 border-b border-[#12141A]/15">
+              <div class="flex items-center justify-between">
+                <h3 class="font-display font-bold text-base">Snapchat Lens Studio Hackathon</h3>
+                <span class="font-mono text-[11px] font-bold px-2 py-0.5 bg-[#E9B949] border border-[#12141A]">2nd Place</span>
+              </div>
+              <p class="text-sm text-[#4B5162] mt-1">Designed and published AR lenses using Generative AI integrations with Team Snapchat India (23 September 2026).</p>
+            </div>
+
+            <div class="pb-3 border-b border-[#12141A]/15">
+              <div class="flex items-center justify-between">
+                <h3 class="font-display font-bold text-base">National-Level 30-Hour Hackathon</h3>
+                <span class="font-mono text-[11px] font-semibold text-[#4B5162]">Thakur Ramnarayan College</span>
+              </div>
+              <p class="text-sm text-[#4B5162] mt-1">Collaborated on a team sprint from ideation to final live presentation.</p>
+            </div>
+
+            <div>
+              <h3 class="font-display font-bold text-base">Awards &amp; Campus Leadership</h3>
+              <ul class="mt-2 space-y-1.5 text-sm text-[#4B5162] list-disc list-inside">
+                <li><strong>1st Place</strong> — Start-up Building Bootcamp</li>
+                <li><strong>Winner</strong> — Mirror Logic Event</li>
+                <li><strong>Publicity Team</strong> — Department Fest</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t-2 border-[#12141A] space-y-2">
+            <span class="font-mono text-xs font-bold uppercase tracking-wider text-[#12141A]">Certifications &amp; Currently Exploring</span>
+            <p class="text-xs text-[#4B5162] leading-relaxed">
+              <strong>Certified in:</strong> Python Programming (Mimo), HTML Basics (Mimo), Prompt Engineering (CDPL).<br />
+              <strong>Exploring:</strong> Agentic AI systems, LeetCode (DSA), cybersecurity fundamentals, photography &amp; videography.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="brutal-card p-8 sm:p-10 reveal">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#E06D3B]">06 // Get in Touch</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl">Open to Data Science, ML &amp; Python internships.</h2>
+          <p class="text-[#4B5162] text-sm sm:text-base max-w-xl">
+            Based in Mumbai, India. Reach out directly via email or phone, or inspect my repositories on GitHub.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <button id="copy-email-btn" class="brutal-btn bg-[#12141A] text-[#F8F5EE] font-mono text-xs font-semibold px-4 py-3 cursor-pointer">
+              Copy Email: aryansynthh@gmail.com
+            </button>
+            <a href="tel:+918692962332" class="brutal-btn bg-[#FFFDF8] text-[#12141A] font-mono text-xs font-semibold px-4 py-3">
+              +91 8692962332
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3 font-mono text-xs">
+          <a href="https://github.com/aryancodes12" target="_blank" rel="noopener noreferrer" class="p-3.5 bg-[#F8F5EE] border-2 border-[#12141A] hover:bg-[#E9B949]/25 transition-colors flex items-center justify-between font-semibold">
+            <span>github.com/aryancodes12</span>
+            <span>↗</span>
+          </a>
+          <a href="https://linkedin.com/in/aryan-rajesh-gupta" target="_blank" rel="noopener noreferrer" class="p-3.5 bg-[#F8F5EE] border-2 border-[#12141A] hover:bg-[#E9B949]/25 transition-colors flex items-center justify-between font-semibold">
+            <span>linkedin.com/in/aryan-rajesh-gupta</span>
+            <span>↗</span>
+          </a>
+          <a href="https://aryancodes12.github.io" target="_blank" rel="noopener noreferrer" class="p-3.5 bg-[#F8F5EE] border-2 border-[#12141A] hover:bg-[#E9B949]/25 transition-colors flex items-center justify-between font-semibold">
+            <span>aryancodes12.github.io</span>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t-2 border-[#12141A] bg-[#FFFDF8] py-6">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 font-mono text-xs text-[#4B5162]">
+      <span>© 2026 Aryan Rajesh Gupta • Mumbai, India</span>
+      <span>Data Science &amp; AI Undergraduate</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Resume View Window Modal -->
+  <div id="resume-modal" class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center bg-[#12141A]/75 backdrop-blur-sm p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-panel bg-[#FFFDF8] border-2 border-[#12141A] shadow-[8px_8px_0_#12141A] w-full max-w-4xl max-h-[92vh] flex flex-col overflow-hidden">
+      <!-- Window Top Bar -->
+      <div class="flex items-center justify-between px-4 sm:px-6 py-3.5 bg-[#12141A] text-[#F8F5EE] border-b-2 border-[#12141A] no-print">
+        <div class="flex items-center gap-2.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#E06D3B]"></span>
+          <span id="resume-modal-title" class="font-mono text-xs sm:text-sm font-semibold">Aryan_Rajesh_Gupta_Resume.pdf — Preview</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="print-resume-btn" class="font-mono text-xs font-semibold px-3 py-1.5 bg-[#E06D3B] text-white border border-white/20 hover:bg-[#c85b2c] transition-colors cursor-pointer">
+            Print / Save PDF
+          </button>
+          <button id="close-resume-modal" aria-label="Close Resume Window" class="font-mono text-xs font-bold px-2.5 py-1.5 bg-[#FFFDF8] text-[#12141A] cursor-pointer">
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <!-- ATS Resume Paper Sheet -->
+      <div id="printable-resume" class="overflow-y-auto p-6 sm:p-10 space-y-6 text-[#12141A] bg-white">
+        <div class="border-b-2 border-[#12141A] pb-4 text-center sm:text-left">
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">ARYAN RAJESH GUPTA</h2>
+          <p class="font-medium text-sm text-[#4B5162] mt-0.5">Data Science &amp; AI Undergraduate | Python Developer | Data Analysis &amp; Visualization</p>
+          <p class="font-mono text-xs text-[#4B5162] mt-2">
+            Mumbai, India | +91 8692962332 | aryansynthh@gmail.com | linkedin.com/in/aryan-rajesh-gupta | github.com/aryancodes12 | aryancodes12.github.io
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-mono text-xs font-bold uppercase tracking-wider border-b border-[#12141A] pb-1 mb-2">Professional Summary</h3>
+          <p class="text-xs sm:text-sm leading-relaxed text-[#252834]">
+            Data Science &amp; AI undergraduate with hands-on Python experience across ML model development, data analysis, and visualization (Python &amp; R). Builds terminal-first, production-style applications and deploys interactive ML web apps with Streamlit, applying OOP, data validation, and security best practices, backed by hackathon and competition experience.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-mono text-xs font-bold uppercase tracking-wider border-b border-[#12141A] pb-1 mb-2">Technical Skills</h3>
+          <ul class="text-xs sm:text-sm space-y-1 text-[#252834]">
+            <li><strong>Programming Languages:</strong> Python, R, SQL, HTML/CSS</li>
+            <li><strong>Machine Learning:</strong> Scikit-learn, XGBoost, Classification &amp; Regression, Model Deployment (Streamlit, Joblib)</li>
+            <li><strong>Data Science &amp; Analysis:</strong> Pandas, NumPy, Statistical Modelling, EDA, Data Cleaning &amp; Validation</li>
+            <li><strong>Data Visualization:</strong> Matplotlib, Seaborn, 2D/3D Visualization Techniques</li>
+            <li><strong>Databases:</strong> MySQL, Oracle, PyMySQL</li>
+            <li><strong>Software Engineering &amp; Tools:</strong> OOP, CLI Application Design, Git, GitHub, VS Code, Linux (Arch/EndeavourOS), Lens Studio, MS Excel</li>
+            <li><strong>Concepts:</strong> Rich-based Terminal UIs, Password Hashing (bcrypt), Session Management, Prompt Engineering, Python Automation</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-mono text-xs font-bold uppercase tracking-wider border-b border-[#12141A] pb-1 mb-2">Projects</h3>
+          <div class="space-y-3 text-xs sm:text-sm text-[#252834]">
+            <div>
+              <div class="flex justify-between font-semibold"><span>Salary Prediction Model</span><span class="font-mono text-xs">Python, Pandas, XGBoost, Streamlit</span></div>
+              <p class="text-[#4B5162]">Built an end-to-end salary prediction pipeline (EDA, data cleaning, feature engineering) using XGBoost regression and deployed an interactive Streamlit app.</p>
+            </div>
+            <div>
+              <div class="flex justify-between font-semibold"><span>Gearbox Failure Prediction</span><span class="font-mono text-xs">Python, Pandas, Scikit-learn, Joblib, Streamlit</span></div>
+              <p class="text-[#4B5162]">Developed a classification model predicting gearbox failures from load, temperature, vibration, and oil level parameters with real-time Streamlit inference.</p>
+            </div>
+            <div>
+              <div class="flex justify-between font-semibold"><span>Wine Type Classification</span><span class="font-mono text-xs">Python, Pandas, Scikit-learn, Joblib, Streamlit</span></div>
+              <p class="text-[#4B5162]">Built and deployed a live Streamlit classifier predicting red or white wine from 12 physicochemical features (acidity, sugar, pH, alcohol).</p>
+            </div>
+            <div>
+              <div class="flex justify-between font-semibold"><span>Synthalytics — AI-Assisted Terminal Data Analysis Tool</span><span class="font-mono text-xs">Python, Pandas, Anthropic SDK</span></div>
+              <p class="text-[#4B5162]">Engineered a phased terminal-first CLI automating CSV/tabular data ingestion, EDA, AI-assisted insights, and reporting.</p>
+            </div>
+            <div>
+              <div class="flex justify-between font-semibold"><span>Authentication System Modular CLI with MySQL Backend</span><span class="font-mono text-xs">Python, MySQL, PyMySQL, bcrypt, Rich</span></div>
+              <p class="text-[#4B5162]">Built a 17-module, 1,300+ line OOP system with Rich terminal UI (25+ components, 15 themes), bcrypt hashing, session management, and MySQL admin dashboard.</p>
+            </div>
+            <div>
+              <div class="flex justify-between font-semibold"><span>Meme Hackathon Dataset Analysis</span><span class="font-mono text-xs">R</span></div>
+              <p class="text-[#4B5162]">Cleaned a 12+ variable dataset, built 5 simple + 2 multiple linear regression models (~97% R²), and created boxplots, heatmaps, and 2D/3D scatter plots.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <h3 class="font-mono text-xs font-bold uppercase tracking-wider border-b border-[#12141A] pb-1 mb-2">Education</h3>
+            <ul class="text-xs space-y-1.5 text-[#252834]">
+              <li><strong>B.Sc. Data Science &amp; AI</strong> — Bhavan's College (2025–2028) | CGPA: 8.62/10</li>
+              <li><strong>12th Grade (Science)</strong> — R.D. National College (2025) | 68.33%</li>
+              <li><strong>10th Grade</strong> — Santacruz West Municipal School (2023) | 81.20%</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-mono text-xs font-bold uppercase tracking-wider border-b border-[#12141A] pb-1 mb-2">Hackathons &amp; Achievements</h3>
+            <ul class="text-xs space-y-1.5 text-[#252834]">
+              <li><strong>2nd Place:</strong> Snapchat AR Hackathon (Team Snapchat India, Sept 2026)</li>
+              <li><strong>1st Place:</strong> Start-up Building Bootcamp; Winner — Mirror Logic Event</li>
+              <li><strong>Participant:</strong> National-Level 30-Hour Hackathon (Thakur Ramnarayan College)</li>
+              <li><strong>Certifications:</strong> Python (Mimo), HTML Basics (Mimo), Prompt Engineering (CDPL)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Case Study Modal -->
+  <div id="project-modal" class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center bg-[#12141A]/75 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+    <div class="modal-panel bg-[#FFFDF8] border-2 border-[#12141A] shadow-[8px_8px_0_#12141A] w-full max-w-xl p-6 sm:p-8 space-y-5">
+      <div class="flex items-start justify-between gap-4 border-b-2 border-[#12141A] pb-4">
+        <div>
+          <span id="project-modal-tag" class="font-mono text-xs font-bold uppercase text-[#E06D3B]"></span>
+          <h3 id="project-modal-title" class="font-display font-extrabold text-2xl mt-1"></h3>
+        </div>
+        <button id="close-project-modal" aria-label="Close Project Details" class="font-mono text-xs font-bold px-2.5 py-1.5 bg-[#12141A] text-white cursor-pointer">✕</button>
+      </div>
+
+      <p id="project-modal-desc" class="text-sm text-[#4B5162] leading-relaxed"></p>
+
+      <div class="space-y-2">
+        <h4 class="font-mono text-xs font-bold uppercase tracking-wider">Key Deliverables &amp; Implementation</h4>
+        <ul id="project-modal-bullets" class="text-sm text-[#12141A] space-y-1.5 list-disc list-inside"></ul>
+      </div>
+
+      <div class="space-y-2">
+        <h4 class="font-mono text-xs font-bold uppercase tracking-wider">Technologies Used</h4>
+        <div id="project-modal-stack" class="flex flex-wrap gap-1.5"></div>
+      </div>
+
+      <div class="pt-3 border-t border-[#12141A]/20 flex justify-end">
+        <a href="https://github.com/aryancodes12" target="_blank" rel="noopener noreferrer" class="brutal-btn bg-[#12141A] text-[#F8F5EE] font-mono text-xs font-semibold px-4 py-2.5">
+          View Repositories on GitHub ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-2.5 bg-[#12141A] text-[#F8F5EE] border-2 border-[#E06D3B] font-mono text-xs font-semibold shadow-lg">
+    Copied to clipboard!
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
