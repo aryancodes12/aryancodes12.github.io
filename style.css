@@ -213,3 +213,138 @@
         padding: 0.2in !important;
       }
     }
+
+.exp-section {
+  --bg: #0b0f17;
+  --surface: #121826;
+  --surface-2: #182032;
+  --text: #e6edf7;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --border: rgba(148, 163, 184, 0.16);
+
+  background: var(--bg);
+  color: var(--text);
+  padding: 2.5rem 1.25rem;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.exp-timeline {
+  max-width: 920px;
+  margin: 0 auto;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.exp-card {
+  display: grid;
+  grid-template-columns: 1fr 28px 1.4fr;
+  align-items: stretch;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.5rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.exp-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(56, 189, 248, 0.45);
+}
+
+.exp-period {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 0.4rem;
+}
+
+.exp-role {
+  margin: 0 0 0.25rem;
+  font-size: 1.15rem;
+}
+
+.exp-org {
+  margin: 0 0 0.85rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.exp-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.exp-divider {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.exp-divider::before {
+  content: "";
+  width: 2px;
+  height: 100%;
+  background: var(--border);
+}
+
+.exp-dot {
+  position: absolute;
+  top: 0.35rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.18);
+}
+
+.exp-summary {
+  margin: 0 0 0.75rem;
+  line-height: 1.55;
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.exp-highlights {
+  margin: 0 0 1rem;
+  padding-left: 1.15rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.exp-highlights li + li {
+  margin-top: 0.35rem;
+}
+
+.exp-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.exp-tags span {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--accent);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+}
+
+@media (max-width: 720px) {
+  .exp-card {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .exp-divider {
+    display: none;
+  }
+}
